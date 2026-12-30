@@ -1,0 +1,20 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.pck
+.pck_hash
+
+# Generated localization staging
+pck_src/
+
+# Local build toolchain (auto-downloaded by build.py)
+.build_tools/
+
+# Editor / OS noise
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "id": "BeautifulBraceletRevert",
+  "name": "Beautiful Bracelet Revert (华美手镯回调)",
+  "author": "Xia",
+  "version": "1.0.0",
+  "description": "Reverts the v0.111.0 nerf to Nonupeipe's Ancient relic Beautiful Bracelet: upon pickup, choose 4 cards in your Deck and enchant them with Swift 2 (instead of 4 random cards). Also restores the relic and Ancient event descriptions in all 17 languages. Standalone (no framework dependency).",
+  "has_dll": true,
+  "has_pck": true,
+  "affects_gameplay": true,
+  "min_game_version": "0.115.0"
+}

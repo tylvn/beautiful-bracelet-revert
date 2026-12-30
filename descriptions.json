@@ -1,0 +1,70 @@
+{
+  "ara": {
+    "BEAUTIFUL_BRACELET.description": "عند الالتقاط، اختر [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات} في [gold]مجموعتك[/gold]. [gold]عزّزها[/gold] بـ [purple]سريع[/purple] [blue]2[/blue].",
+    "BEAUTIFUL_BRACELET.eventDescription": "اختر [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات} في [gold]مجموعتك[/gold]. [gold]عزّزها[/gold] بـ [purple]Swift {Swift}[/purple]."
+  },
+  "deu": {
+    "BEAUTIFUL_BRACELET.description": "Wähle beim Aufheben [blue]{Cards}[/blue] {Cards:plural:Karte|Karten} in deinem [gold]Deck[/gold] und [gold]verzaubere[/gold] sie mit [purple]Flott[/purple] [blue]2[/blue].",
+    "BEAUTIFUL_BRACELET.eventDescription": "Wähle [blue]{Cards}[/blue] {Cards:plural:Karte|Karten} in deinem [gold]Deck[/gold] und [gold]verzaubere[/gold] sie mit [purple]Flott {Swift}[/purple]."
+  },
+  "eng": {
+    "BEAUTIFUL_BRACELET.description": "Upon pickup, [gold]Choose[/gold] [blue]{Cards}[/blue] {Cards:plural:card|cards} in your [gold]Deck[/gold]. [gold]Enchant[/gold] them with [purple]Swift[/purple] [blue]2[/blue].",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Choose[/gold] [blue]{Cards}[/blue] {Cards:plural:card|cards} in your [gold]Deck[/gold]. [gold]Enchant[/gold] them with [purple]Swift {Swift}[/purple]."
+  },
+  "esp": {
+    "BEAUTIFUL_BRACELET.description": "Al recogerla, [gold]elige[/gold] [blue]{Cards}[/blue] {Cards:plural:carta|cartas} en el [gold]mazo[/gold] y [gold]encántalas[/gold] con [purple]Velocidad[/purple] [blue]2[/blue].",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Elige[/gold] [blue]{Cards}[/blue] {Cards:plural:carta|cartas} en el [gold]mazo[/gold] y [gold]encántalas[/gold] con [purple]Velocidad {Swift}[/purple]."
+  },
+  "fra": {
+    "BEAUTIFUL_BRACELET.description": "Lorsque vous obtenez cette relique, [gold]choisissez[/gold] [blue]{Cards}[/blue] {Cards:plural:carte|cartes} dans votre [gold]Deck[/gold] et [gold]Envoûtez[/gold]-les avec [purple]Célérité[/purple] [blue]2[/blue].",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Choisissez[/gold] [blue]{Cards}[/blue] {Cards:plural:carte|cartes} dans votre [gold]Deck[/gold] et [gold]Envoûtez[/gold]-les avec [purple]Célérité {Swift}[/purple]."
+  },
+  "ind": {
+    "BEAUTIFUL_BRACELET.description": "Saat didapat, [gold]pilih[/gold] [blue]{Cards}[/blue] {Cards:plural:kartu|kartu} dalam [gold]Dek[/gold] dan [gold]beri Efek[/gold] [purple]Cepat[/purple] [blue]2[/blue].",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Pilih[/gold] [blue]{Cards}[/blue] {Cards:plural:kartu|kartu} dalam [gold]Dek[/gold] dan [gold]beri Efek[/gold] [purple]Cepat {Swift}[/purple]."
+  },
+  "ita": {
+    "BEAUTIFUL_BRACELET.description": "Dopo aver ottenuto questa reliquia, [gold]scegli[/gold] [blue]{Cards}[/blue] {Cards:plural:carta|carte} nel tuo [gold]mazzo[/gold] e [gold]incantali[/gold] con [blue]2[/blue] di [purple]Rapidità[/purple].",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Scegli[/gold] [blue]{Cards}[/blue] {Cards:plural:carta|carte} nel tuo [gold]mazzo[/gold] e [gold]incantali[/gold] con [purple]{Swift} di Rapidità[/purple]."
+  },
+  "jpn": {
+    "BEAUTIFUL_BRACELET.description": "取得時、[gold]デッキ[/gold]から[blue]{Cards}[/blue]枚を[gold]選び[/gold]、[purple]迅速[/purple][blue]2[/blue]を[gold]エンチャント[/gold]する。",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]デッキ[/gold]から[blue]{Cards}[/blue]枚を[gold]選び[/gold]、[purple]迅速{Swift}[/purple]を[gold]エンチャント[/gold]する。"
+  },
+  "kor": {
+    "BEAUTIFUL_BRACELET.description": "획득 시, [gold]덱[/gold]에서 [blue]{Cards}[/blue]장을 [gold]선택[/gold]해 [purple]신속[/purple]을 [blue]2[/blue] [gold]인챈트[/gold]합니다.",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]덱[/gold]에서 [blue]{Cards}[/blue]장을 [gold]선택[/gold]해 [purple]신속[/purple]을 [purple]{Swift}[/purple] [gold]인챈트[/gold]합니다."
+  },
+  "pol": {
+    "BEAUTIFUL_BRACELET.description": "Przy podniesieniu [gold]wybierz[/gold] [blue]{Cards}[/blue] {Cards:plural:kartę|karty|kart} z [gold]talii[/gold] i rzuć [gold]Zaklęcie[/gold] [purple]Sprint[/purple] [blue]2[/blue] na nie.",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Wybierz[/gold] [blue]{Cards}[/blue] {Cards:plural:kartę|karty|kart} z [gold]talii[/gold] i rzuć [gold]Zaklęcie[/gold] [purple]Sprint {Swift}[/purple] na nie."
+  },
+  "ptb": {
+    "BEAUTIFUL_BRACELET.description": "Ao coletar esta relíquia, [gold]escolha[/gold] [blue]{Cards}[/blue] {Cards:plural:carta|cartas} no seu [gold]Baralho[/gold] e [gold]Encante[/gold]-as com [purple]Célere[/purple] [blue]2[/blue].",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Escolha[/gold] [blue]{Cards}[/blue] {Cards:plural:carta|cartas} no seu [gold]Baralho[/gold] e [gold]Encante[/gold]-as com [purple]Célere {Swift}[/purple]."
+  },
+  "rus": {
+    "BEAUTIFUL_BRACELET.description": "При получении [gold]выберите[/gold] [blue]{Cards}[/blue] {Cards:plural(ru):карту|карты|карт} и наложите [gold]чары[/gold] [purple]«Скорость»[/purple] [blue]2[/blue] на них.",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Выберите[/gold] [blue]{Cards}[/blue] {Cards:plural(ru):карту|карты|карт} и наложите [gold]чары[/gold] [purple]«Скорость» {Swift}[/purple] на них."
+  },
+  "spa": {
+    "BEAUTIFUL_BRACELET.description": "Al recoger esta reliquia, [gold]Elige[/gold] [blue]{Cards}[/blue] {Cards:plural:carta|cartas} de tu [gold]Mazo[/gold] y [gold]Encántalas[/gold] con [purple]Rapidez[/purple] [blue]2[/blue].",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Elige[/gold] [blue]{Cards}[/blue] {Cards:plural:carta|cartas} de tu [gold]Mazo[/gold] y [gold]Encántalas[/gold] con [purple]Rapidez[/purple] [blue]{Swift}[/blue]."
+  },
+  "tha": {
+    "BEAUTIFUL_BRACELET.description": "เมื่อรับมา [gold]เลือก[/gold]การ์ด [blue]{Cards}[/blue] ใบใน[gold]กองการ์ด[/gold] แล้ว[gold]ร่ายมนต์[/gold] [purple]มนตร์ฉับพลัน[/purple] [blue]2[/blue] ให้",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]เลือก[/gold]การ์ด [blue]{Cards}[/blue] ใบใน[gold]กองการ์ด[/gold] แล้ว[gold]ร่ายมนต์[/gold] [purple]มนตร์ฉับพลัน {Swift}[/purple] ให้"
+  },
+  "tur": {
+    "BEAUTIFUL_BRACELET.description": "Bu kalıntıyı aldığında [gold]Deste[/gold]'ndeki [blue]{Cards}[/blue] {Cards:plural:kartı|kartı} [gold]seç[/gold] ve [blue]2[/blue] [purple]Hızlı[/purple] ile [gold]Büyüle[/gold].",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]Deste[/gold]'ndeki [blue]{Cards}[/blue] {Cards:plural:kartı|kartı} [gold]seç[/gold] ve [purple]{Swift} Hızlı[/purple] ile [gold]Büyüle[/gold]."
+  },
+  "zhs": {
+    "BEAUTIFUL_BRACELET.description": "拾起时，[gold]选择[/gold]你[gold]牌组[/gold]中的[blue]{Cards}[/blue]张牌，[gold]附魔[/gold]：[purple]迅捷[/purple][blue]2[/blue]。",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]选择[/gold]你[gold]牌组[/gold]中的[blue]{Cards}[/blue]张牌，[gold]附魔[/gold]：[purple]迅捷{Swift}[/purple]。"
+  },
+  "zht": {
+    "BEAUTIFUL_BRACELET.description": "拾取時，[gold]選擇[/gold]你的[gold]牌組[/gold]中 [blue]{Cards}[/blue] 張牌，[gold]附魔[/gold]上[purple]迅捷[/purple] [blue]2[/blue]。",
+    "BEAUTIFUL_BRACELET.eventDescription": "[gold]選擇[/gold]你的[gold]牌組[/gold]中 [blue]{Cards}[/blue] 張牌，[gold]附魔[/gold]上[purple]迅捷 {Swift}[/purple]。"
+  }
+}
